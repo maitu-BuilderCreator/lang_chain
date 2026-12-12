@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f3d7ff80-213d-4ad6-8a56-1caf5eee9955" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/env" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;maitu-BuilderCreator&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/maitu-BuilderCreator/lang_chain.git&quot;,
+    &quot;accountId&quot;: &quot;5dba9938-35a7-402a-ba6d-988d21731938&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000002436" />
+      <entry key="MS500" value="1.0030017098844726" />
+      <entry key="S2" value="1.2401220766714633" />
+      <entry key="S5" value="1.7706359230737463" />
+      <entry key="S10" value="2.751622392855171" />
+      <entry key="S30" value="6.677664413285277" />
+      <entry key="S60" value="12.0273550407718" />
+      <entry key="M2" value="20.801753925903917" />
+      <entry key="M5" value="35.983366041606864" />
+      <entry key="M10" value="49.69317549748981" />
+      <entry key="M15" value="58.32211615498549" />
+      <entry key="M30" value="83.96984145151829" />
+      <entry key="H1" value="136.20841203001177" />
+      <entry key="H2" value="198.4134728050422" />
+      <entry key="H4" value="247.8313143315897" />
+      <entry key="D1" value="303.0548595358406" />
+      <entry key="W1" value="314.1076043389549" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.772697816082833E-112" />
+      <entry key="MS500" value="4.464028328322917E-23" />
+      <entry key="S2" value="2.584858433773577E-6" />
+      <entry key="S5" value="0.0058823835753166525" />
+      <entry key="S10" value="0.08419141172065023" />
+      <entry key="S30" value="0.6737295874365192" />
+      <entry key="S60" value="1.4517311449408625" />
+      <entry key="M2" value="2.4752921466732527" />
+      <entry key="M5" value="3.6867687431594147" />
+      <entry key="M10" value="4.277423795971296" />
+      <entry key="M15" value="4.523041437982543" />
+      <entry key="M30" value="5.0758441850433496" />
+      <entry key="H1" value="6.1611507454993175" />
+      <entry key="H2" value="7.475880158225265" />
+      <entry key="H4" value="8.531916845114878" />
+      <entry key="D1" value="9.720377377659766" />
+      <entry key="W1" value="9.959101166137385" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.2891444756741746E-4" />
+      <entry key="MS500" value="0.20356401379082692" />
+      <entry key="S2" value="0.8975183179896633" />
+      <entry key="S5" value="1.5966218631203766" />
+      <entry key="S10" value="2.694116387871553" />
+      <entry key="S30" value="7.226878511245078" />
+      <entry key="S60" value="13.366386019090559" />
+      <entry key="M2" value="23.180845994771662" />
+      <entry key="M5" value="39.60992644206643" />
+      <entry key="M10" value="53.934764077646285" />
+      <entry key="M15" value="62.81969451329097" />
+      <entry key="M30" value="89.03163411270793" />
+      <entry key="H1" value="142.36154728051858" />
+      <entry key="H2" value="205.88478338893253" />
+      <entry key="H4" value="256.36072447205663" />
+      <entry key="D1" value="312.77477777390646" />
+      <entry key="W1" value="324.0666387299555" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3NH3OqSCy1rOgqHqAKj9d2c5UJm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "project/hello__world",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="lang_chain_maitu" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f3d7ff80-213d-4ad6-8a56-1caf5eee9955" name="Changes" comment="" />
+      <created>1796890142723</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796890142723</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
