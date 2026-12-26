@@ -3,11 +3,22 @@ name = "lang-chain-maitu"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
+authors = [
+    { name = "maitu-BuilderCreator", email = "277287093+maitu-BuilderCreator@users.noreply.github.com" }
+]
 requires-python = ">=3.13"
 dependencies = [
     "black>=26.12.0",
     "isort>=9.0.2",
-    "langchain-tavily>=0.2.18",
+    "langchain>=1.7.0",
+    "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.11",
     "python-dotenv>=1.2.4",
-    "tavily-python>=0.8.5",
 ]
+
+[project.scripts]
+lang-chain-maitu = "lang_chain_maitu:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
